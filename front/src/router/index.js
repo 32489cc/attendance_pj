@@ -4,6 +4,11 @@ import { useAuthStore } from '@/stores/auth'
 const routes = [
   {
     path: '/',
+    name: 'Home',
+    component: () => import('@/views/Home.vue')
+  },
+  {
+    path: '/login-select',
     name: 'LoginSelect',
     component: () => import('@/views/LoginSelect.vue')
   },
