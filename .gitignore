@@ -1,0 +1,22 @@
+# Dependencies
+front/node_modules/
+
+# Build outputs
+front/dist/
+back/pj/target/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Claude Code local config
+.claude/
+
+# MySQL data
+mysql/data/

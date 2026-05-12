@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: pj
+  datasource:
+    url: jdbc:mysql://localhost:3306/attendance_db?useSSL=false&serverTimezone=Asia/Shanghai&characterEncoding=UTF-8
+    username: admin               # 数据库用户名
+    password: admin               # 数据库密码
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true  # 下划线转驼峰（created_at → createdAt）
+
+jwt:
+  secret: attendance-system-secret-key-please-change-in-production-32chars
+  expiration-ms: 86400000         # Token 有效期：24 小时（毫秒）

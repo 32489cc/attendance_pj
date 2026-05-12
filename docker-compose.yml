@@ -1,0 +1,17 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: attendance-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: admin   # root 密码
+      MYSQL_DATABASE: attendance_db # 自动创建的数据库
+      MYSQL_USER: admin            # 普通用户名
+      MYSQL_PASSWORD: admin        # 普通用户密码
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql           # 数据持久化
+      - ./mysql/my.cnf:/etc/mysql/conf.d/my.cnf  # 字符集配置
+
+volumes:
+  mysql-data:
